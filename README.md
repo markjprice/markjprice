@@ -1,23 +1,24 @@
-## Hi there 👋, I am Mark J. Price. Author. Teacher. Builder.
+## Hi there 👋, I am Mark J. Price. Author. Teacher. Creator.
 
 - 📖 You can get my books from [Amazon](https://www.amazon.com/Mark-J-Price/e/B071DW3QGN/), my publisher [Packt](https://subscription.packtpub.com/search?query=mark+j.+price), or any good book store.
 - 🤔 My Amazon author profile: https://www.amazon.com/stores/author/B071DW3QGN/about
 - 📚 My Amazon book list: https://www.amazon.com/stores/author/B071DW3QGN/
 - 📚 My [*AI Visual Bible* series](https://www.amazon.com/stores/page/A90E1828-D22A-49EC-BACE-9BDFA7057EB3) for non-technical knowledge workers:
    - 📗 *ChatGPT Visual Bible* September 9, 2026: https://www.amazon.com/dp/180865515X/
-   - 📗 *OpenAI Codex Visual Bible* coming December 2026: https://www.amazon.com/dp/B0HKD6Q5SS/
    - 📕 *Claude Visual Bible* September 29, 2026: https://www.amazon.com/dp/1808658396/
    - 📕 *Claude Code Visual Bible* October 19, 2026: https://www.amazon.com/dp/B0HK3TCHMT/
    - 📘 *Siri AI Visual Bible* October 21, 2026: https://www.amazon.com/dp/1807427056/
-   - 📘 *Microsoft Copilot Visual Bible* coming December 2026
    - 📙 *Everything AI Visual Bible* coming December 2026
-   - 📙 *Gemini Visual Bible* coming January 2027
+   - 📘 *Microsoft Copilot Visual Bible* coming December 2026
+   - 📗 *OpenAI Codex Visual Bible* coming December 2026: https://www.amazon.com/dp/B0HKD6Q5SS/
+   - 📘 *Google Gemini Visual Bible* coming January 2027
+   - 📗 *Creating Media with AI Visual Bible* coming March 2027
 - 📚 I’m also working on a couple of books for intermediate-level AI operators:
    - 📙 *Building Agent Skills* coming January 2027
    - 📙 *Building Agent Teams* coming March 2027
 - 🌱 You can read a [Q&A](q-and-a.md) with me.
 - 💬 Ask me about any issues that you might be having with the code from my books in the [Packt Discord server channels](https://discordapp.com/channels/963343534323269662/1304404936355872788).
-- 📫 How to reach me: `markjprice` is also my Gmail and MSN account names.
+- 📫 How to reach me: `markjprice` is also my Gmail and MSN accounts name.
 - ⚡ Michelle McNamara: "It’s chaos. Be kind."
 
 ---

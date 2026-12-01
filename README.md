@@ -1,4 +1,4 @@
-## Hi there 👋, I am Mark J. Price. Author. Teacher. Programmer.
+## Hi there 👋, I am Mark J. Price. Author. Teacher. Builder.
 
 - 📖 You can get my books from [Amazon](https://www.amazon.com/Mark-J-Price/e/B071DW3QGN/), my publisher [Packt](https://subscription.packtpub.com/search?query=mark+j.+price), or any good book store.
 - 🤔 My Amazon author profile: https://www.amazon.com/stores/author/B071DW3QGN/about

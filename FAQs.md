@@ -189,6 +189,6 @@ Some readers think that because my name is on the front cover, that means the bo
 
 Authors who work with publishers just write the content. Authors are not involved in pricing and distribution, and they certainly cannot give the books away for free, or give you permission to read the books without paying for them. Authors also cannot give you permission to create new works based on Packt's books (intellectual property) or join a revenue sharing scheme or affiliate program. 
 
-Inside each book cover you will see who actually owns the book. For example, for my tenth edition: **Copyright &copy; 2025 Packt Publishing**, as shown in the figure below: 
+Inside each book cover you will see who actually owns the book. For example, for my tenth edition: **Copyright &copy; 2026 Packt Publishing**, as shown in the figure below: 
 
-![Copyright (C) 2025 Packt Publishing](assets/copyright.png)
+![Copyright (C) 2026 Packt Publishing](assets/copyright.png)
